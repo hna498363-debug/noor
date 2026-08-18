@@ -1,0 +1,1196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المعلمة الاستثنائية - من أداء الحصة إلى صناعة الأثر</title>
+    <!-- تضمين Tailwind CSS للتصميم -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #bbd8dd;
+            color: #bbd8dd;
+        }
+    </style>
+</head>
+<body class="leading-relaxed">
+
+   <!-- شريط تحميل PDF الثابت في الزاوية -->
+<div class="fixed bottom-4 left-4 z-50">
+    <button onclick="window.print()" class="bg-teal-700 hover:bg-teal-800 text-white px-4 py-2.5 rounded-xl shadow-lg flex items-center gap-2 text-sm font-semibold transition cursor-pointer">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+        </svg>
+        تحميل PDF
+    </button>
+</div>
+
+    <!-- القسم الأول: البطل (Hero Section) مع صورة الخلفية -->
+    <header class="relative bg-cover bg-center text-white py-16 px-4 overflow-hidden" style="background-image:url('imagesNN.jpeg');">
+        
+        <!-- طبقة شفافة داكنة فوق الصورة لضمان قراءة النصوص بوضوح -->
+        <div class="absolute inset-0 bg-slate-900/70 backdrop-blur-[2px]"></div>
+
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <div class="inline-block bg-teal-900/60 border border-teal-500/30 text-teal-100 px-4 py-1.5 rounded-full text-xs font-semibold mb-6">
+                ✨ مادة تدريبية ملهمة · مختصرة · قابلة للتطبيق غدًا
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold mb-3 tracking-wide">المعلمة الاستثنائية</h1>
+            <p class="text-xl md:text-2xl text-teal-100 font-medium mb-6">من أداء الحصة… إلى صناعة الأثر</p>
+            
+            <p class="text-base md:text-lg text-teal-50 max-w-2xl mx-auto mb-8 leading-relaxed">
+                لا تُقاس المعلمة الاستثنائية بما تقوله في الحصة، بل بما أصبح الطالب قادرًا على قوله وفعله والتفكير فيه بعد الحصة.
+            </p>
+
+            <div class="flex flex-wrap justify-center gap-2.5 mb-8 text-xs font-semibold">
+                <span class="bg-teal-800/80 border border-teal-600/40 px-3.5 py-1.5 rounded-lg">المعايير المهنية</span>
+                <span class="bg-teal-800/80 border border-teal-600/40 px-3.5 py-1.5 rounded-lg">مهارات القرن ٢١</span>
+                <span class="bg-teal-800/80 border border-teal-600/40 px-3.5 py-1.5 rounded-lg">نواتج التعلم</span>
+                <span class="bg-teal-800/80 border border-teal-600/40 px-3.5 py-1.5 rounded-lg">معادلة الحصة</span>
+            </div>
+
+            <div class="text-teal-100 text-xs space-y-1 mb-8 opacity-90">
+                <p>إعداد مديرة المدرسة: نوره بنت سعيد القحطاني</p>
+                <p>الابتدائية الثانية بالثقبة</p>
+                <p class="font-bold text-white">١٤٤٨هـ</p>
+            </div>
+
+            <!-- زر الانتقال للأسئلة -->
+
+    <a href="اسالة.html" class="inline-flex items-center gap-2 bg-white hover:bg-teal-50 text-teal-900 font-bold px-6 py-3 rounded-xl transition duration-300 shadow-md text-sm">
+        <span>ابدئي بالسؤال الاستفتاحي التفاعلي</span>
+        <span class="text-teal-700">←</span>
+    </a>
+</div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 py-12 space-y-16">
+
+        <!-- الفكرة الجوهرية -->
+        <section class="bg-white p-8 rounded-3xl shadow-xs border border-amber-100 text-center relative">
+            <div class="text-amber-400 text-3xl mb-2">❝</div>
+            <p class="text-slate-500 text-sm mb-1">ماذا لو لم يكن السؤال:</p>
+            <p class="text-xl md:text-2xl font-extrabold text-teal-900 mb-3">«هل شرحتِ الدرس جيدًا؟»</p>
+            <p class="text-slate-500 text-sm mb-1">بل أصبح:</p>
+            <p class="text-xl md:text-2xl font-extrabold text-teal-900 mb-6">«ماذا أصبح طالبكِ قادرًا على أن يفعل الآن — ولم يكن قادرًا عليه قبل أن يدخل حصتك؟»</p>
+            <div class="inline-block bg-teal-50 text-teal-800 font-bold px-5 py-2.5 rounded-xl text-sm border border-teal-100">
+                هنا تبدأ المعلمة الاستثنائية.
+            </div>
+        </section>
+
+        <!-- أولًا: من هي المعلمة الاستثنائية؟ -->
+        <section class="bg-white p-8 rounded-3xl shadow-xs border border-slate-100">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="bg-teal-100 text-teal-800 text-xs font-bold px-2.5 py-1 rounded-md">أولًا</span>
+            </div>
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-3">من هي المعلمة الاستثنائية؟</h2>
+            <p class="text-slate-600 mb-6 text-sm">ليست الأكثر حديثًا، ولا الأكثر استخدامًا للاستراتيجيات، ولا الأكثر ازدحامًا بالأنشطة — إنها المعلمة التي تجعل التعلم يحدث.</p>
+            
+            <div class="bg-slate-50 p-6 rounded-2xl mb-8 border border-slate-100">
+                <p class="font-bold text-slate-800 mb-4 text-sm">تدخل الحصة وهي تعرف:</p>
+                <div class="grid md:grid-cols-2 gap-3 text-sm">
+                    <div class="bg-white p-3.5 rounded-xl border border-slate-200/60 shadow-2xs flex items-center gap-2 text-slate-700">
+                        <span class="text-amber-500">✔</span> ماذا أريد أن يتعلم الطالب؟
+                    </div>
+                    <div class="bg-white p-3.5 rounded-xl border border-slate-200/60 shadow-2xs flex items-center gap-2 text-slate-700">
+                        <span class="text-amber-500">✔</span> كيف سأعرف أنه تعلّم؟
+                    </div>
+                    <div class="bg-white p-3.5 rounded-xl border border-slate-200/60 shadow-2xs flex items-center gap-2 text-slate-700">
+                        <span class="text-amber-500">✔</span> ماذا سأفعل إذا لم يتعلم؟
+                    </div>
+                    <div class="bg-white p-3.5 rounded-xl border border-slate-200/60 shadow-2xs flex items-center gap-2 text-slate-700">
+                        <span class="text-amber-500">✔</span> وكيف سأدفع من أتقن إلى مستوى أعلى؟
+                    </div>
+                </div>
+            </div>
+
+            <p class="font-bold text-slate-900 mb-4 text-center text-sm">التميز الحقيقي ينتقل من:</p>
+            <div class="grid md:grid-cols-2 gap-3 mb-6 text-sm">
+                <div class="bg-rose-50/60 border border-rose-100 p-4 rounded-xl text-center">
+                    <span class="text-rose-500 font-bold block text-xs mb-1">❌ القديم</span>
+                    <span class="text-rose-900 font-semibold">تقديم الدرس / شرح المحتوى / إنجاز المنهج / إدارة الصف</span>
+                </div>
+                <div class="bg-teal-50/60 border border-teal-100 p-4 rounded-xl text-center">
+                    <span class="text-teal-600 font-bold block text-xs mb-1">✅ الاستثنائي</span>
+                    <span class="text-teal-900 font-semibold">صناعة التعلم / بناء الفهم / تحقيق نواتج التعلم / قيادة التعلم</span>
+                </div>
+            </div>
+
+            <p class="text-slate-500 text-xs text-center">
+                يتسق هذا مع توجه التعليم السعودي نحو قياس تعلم الطالب بما يستطيع قوله أو فعله أو كتابته، مع الاهتمام بالتقويم البنائي ومهارات القرن الحادي والعشرين.
+            </p>
+        </section>
+
+        <!-- ثانيًا: المعايير المهنية -->
+        <section class="bg-white p-8 rounded-3xl shadow-xs border border-slate-100">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="bg-teal-100 text-teal-800 text-xs font-bold px-2.5 py-1 rounded-md">ثانيًا</span>
+            </div>
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-2">المعلمة الاستثنائية في ضوء المعايير المهنية</h2>
+            <p class="text-slate-600 mb-6 text-sm">المعيار المهني ليس ورقة للتقويم — إنه صورة للمعلمة التي نريد أن يلتقي بها الطالب كل يوم. تظهر عمليًا في أربعة أبعاد:</p>
+
+            <div class="grid md:grid-cols-2 gap-4 mb-6">
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-100">
+                    <h3 class="font-bold text-teal-900 text-base mb-3 flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-teal-600"></span> تعرف ماذا تُعلِّم
+                    </h3>
+                    <ul class="space-y-2 text-slate-600 text-xs">
+                        <li>• متمكنة من تخصصها.</li>
+                        <li>• تفهم المفاهيم بعمق.</li>
+                        <li>• تربط المعرفة بالحياة.</li>
+                        <li>• تعرف ما الذي يمثل تعلمًا حقيقيًا وما الذي يمثل مجرد حفظ.</li>
+                    </ul>
+                </div>
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-100">
+                    <h3 class="font-bold text-teal-900 text-base mb-3 flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-teal-600"></span> تعرف مَن أمامها
+                    </h3>
+                    <ul class="space-y-2 text-slate-600 text-xs">
+                        <li>• تقرأ احتياجات طلابها.</li>
+                        <li>• تراعي الفروق الفردية.</li>
+                        <li>• تبني بيئة آمنة ومحفزة.</li>
+                        <li>• تؤمن أن قدرة الطالب ليست ثابتة.</li>
+                    </ul>
+                </div>
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-100">
+                    <h3 class="font-bold text-teal-900 text-base mb-3 flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-teal-600"></span> تعرف كيف تجعلهم يتعلمون
+                    </h3>
+                    <ul class="space-y-2 text-slate-600 text-xs">
+                        <li>• تعلم نشط وأسئلة عميقة.</li>
+                        <li>• تعلم تعاوني وحل مشكلات.</li>
+                        <li>• تطبيقات واقعية.</li>
+                        <li>• تقويم مستمر.</li>
+                    </ul>
+                </div>
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-100">
+                    <h3 class="font-bold text-teal-900 text-base mb-3 flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-teal-600"></span> تعرف كيف تطور نفسها
+                    </h3>
+                    <ul class="space-y-2 text-slate-600 text-xs">
+                        <li>• لا تقول «أنا أعرف».</li>
+                        <li>• بل تسأل: «ماذا أحتاج أن أعرف أكثر؟».</li>
+                        <li>• معرفة، وممارسة، وتأمل.</li>
+                        <li>• تطوير مستمر لا يتوقف.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <p class="text-slate-500 text-xs text-center">اعتمدت هيئة تقويم التعليم والتدريب المعايير والمسارات المهنية للمعلمين بهدف تطوير الأداء المهني وتشجيع الإبداع والتطبيق العملي للمعايير.</p>
+        </section>
+
+        <!-- ثالثًا: المعايير العالمية -->
+        <section class="bg-white p-8 rounded-3xl shadow-xs border border-slate-100">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="bg-teal-100 text-teal-800 text-xs font-bold px-2.5 py-1 rounded-md">ثالثًا</span>
+            </div>
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-2">المعلمة الاستثنائية وفق المعايير العالمية</h2>
+            <p class="text-slate-600 mb-6 text-sm">المعلم العالمي لم يعد ناقلًا للمعلومات — بل أصبح مصممًا للتعلم، ميسرًا، محفزًا، مقومًا، ومبتكرًا.</p>
+
+            <div class="flex flex-wrap gap-2 justify-center mb-8">
+                <span class="bg-teal-50 border border-teal-200 text-teal-900 px-4 py-2 rounded-xl font-semibold text-xs">مصمم للتعلم</span>
+                <span class="bg-teal-50 border border-teal-200 text-teal-900 px-4 py-2 rounded-xl font-semibold text-xs">ميسّر</span>
+                <span class="bg-teal-50 border border-teal-200 text-teal-900 px-4 py-2 rounded-xl font-semibold text-xs">محفّز</span>
+                <span class="bg-teal-50 border border-teal-200 text-teal-900 px-4 py-2 rounded-xl font-semibold text-xs">مقوّم</span>
+                <span class="bg-teal-50 border border-teal-200 text-teal-900 px-4 py-2 rounded-xl font-semibold text-xs">مبتكر</span>
+                <span class="bg-teal-50 border border-teal-200 text-teal-900 px-4 py-2 rounded-xl font-semibold text-xs">صانع أثر</span>
+            </div>
+
+            <div class="bg-slate-50 p-6 rounded-2xl text-center mb-4 border border-slate-100">
+                <p class="font-bold text-slate-800 mb-4 text-xs">اسألي نفسك قبل كل درس — هل سأجعل الطالب:</p>
+                <div class="flex flex-wrap justify-center gap-2">
+                    <span class="bg-white border border-slate-200 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-700">يفكر؟</span>
+                    <span class="bg-white border border-slate-200 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-700">يناقش؟</span>
+                    <span class="bg-white border border-slate-200 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-700">يحل؟</span>
+                    <span class="bg-white border border-slate-200 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-700">يبدع؟</span>
+                    <span class="bg-white border border-slate-200 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-700">يتعاون؟</span>
+                    <span class="bg-white border border-slate-200 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-700">يطبق؟</span>
+                    <span class="bg-white border border-slate-200 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-700">يدافع عن رأيه؟</span>
+                </div>
+                <p class="text-slate-500 text-xs mt-4">إذا كانت الإجابة نعم — فأنتِ لا تقدمين درسًا فقط؛ أنتِ تبنين إنسانًا.</p>
+            </div>
+
+            <p class="text-slate-500 text-xs text-center">تؤكد الأطر العالمية الحديثة على قدرة المعلم على تصميم تعلم يرتبط بمشكلات حقيقية، ويجعل الطلاب يتعاونون في التفكير والحل والتواصل والتأمل.</p>
+        </section>
+
+        <!-- رابعًا: مهارات القرن الحادي والعشرين -->
+        <section class="bg-white p-8 rounded-3xl shadow-xs border border-slate-100">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="bg-teal-100 text-teal-800 text-xs font-bold px-2.5 py-1 rounded-md">رابعًا</span>
+            </div>
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-2">المعلمة الاستثنائية تصنع مهارات القرن الحادي والعشرين</h2>
+            <p class="text-slate-600 mb-6 text-sm">المهارات ليست فقرة إضافية في الدرس — المهارة تُبنى من خلال طريقة تقديم الدرس نفسه.</p>
+
+            <div class="space-y-2.5 mb-6 text-xs">
+                <div class="grid md:grid-cols-2 gap-2.5">
+                    <div class="bg-rose-50/60 p-3.5 rounded-xl border border-rose-100 text-rose-900 font-medium">بدلًا من أن تقولي: «احفظي المعلومة.»</div>
+                    <div class="bg-teal-50/60 p-3.5 rounded-xl border border-teal-100 text-teal-900 font-medium">قولي: «فسّري لماذا؟»</div>
+                </div>
+                <div class="grid md:grid-cols-2 gap-2.5">
+                    <div class="bg-rose-50/60 p-3.5 rounded-xl border border-rose-100 text-rose-900 font-medium">بدلًا من أن تقولي: «ما الإجابة؟»</div>
+                    <div class="bg-teal-50/60 p-3.5 rounded-xl border border-teal-100 text-teal-900 font-medium">قولي: «ما دليلك؟»</div>
+                </div>
+                <div class="grid md:grid-cols-2 gap-2.5">
+                    <div class="bg-rose-50/60 p-3.5 rounded-xl border border-rose-100 text-rose-900 font-medium">بدلًا من أن تقولي: «انسخي الحل.»</div>
+                    <div class="bg-teal-50/60 p-3.5 rounded-xl border border-teal-100 text-teal-900 font-medium">قولي: «هل تستطيعين ابتكار حل آخر؟»</div>
+                </div>
+                <div class="grid md:grid-cols-2 gap-2.5">
+                    <div class="bg-rose-50/60 p-3.5 rounded-xl border border-rose-100 text-rose-900 font-medium">بدلًا من أن تقولي: «اعملي وحدك.»</div>
+                    <div class="bg-teal-50/60 p-3.5 rounded-xl border border-teal-100 text-teal-900 font-medium">قولي: «صممي الحل مع فريقك.»</div>
+                </div>
+            </div>
+
+            <div class="bg-slate-50 p-6 rounded-2xl text-center border border-slate-100">
+                <p class="text-slate-700 font-bold mb-3 text-xs">وهنا ننتقل إلى:</p>
+                <div class="flex flex-wrap justify-center gap-2">
+                    <span class="bg-amber-600 text-white px-3 py-1.5 rounded-lg text-xs font-semibold">التفكير الناقد</span>
+                    <span class="bg-amber-600 text-white px-3 py-1.5 rounded-lg text-xs font-semibold">حل المشكلات</span>
+                    <span class="bg-amber-600 text-white px-3 py-1.5 rounded-lg text-xs font-semibold">الإبداع</span>
+                    <span class="bg-amber-600 text-white px-3 py-1.5 rounded-lg text-xs font-semibold">التواصل</span>
+                    <span class="bg-amber-600 text-white px-3 py-1.5 rounded-lg text-xs font-semibold">التعاون</span>
+                    <span class="bg-amber-600 text-white px-3 py-1.5 rounded-lg text-xs font-semibold">التعلم الذاتي</span>
+                    <span class="bg-amber-600 text-white px-3 py-1.5 rounded-lg text-xs font-semibold">الثقافة الرقمية</span>
+                </div>
+                <p class="text-slate-500 text-xs mt-3">مهارات تؤكد وزارة التعليم دمجها في المناهج والتعليم العام.</p>
+            </div>
+        </section>
+
+        <!-- خامسًا: نواتج التعلم -->
+        <section class="bg-white p-8 rounded-3xl shadow-xs border border-slate-100">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="bg-teal-100 text-teal-800 text-xs font-bold px-2.5 py-1 rounded-md">خامسًا</span>
+            </div>
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-2">المعلمة الاستثنائية تبدأ من ناتج التعلم</h2>
+            <p class="text-slate-600 mb-6 text-sm">قبل أن تخططي للدرس، لا تسألي: «ماذا سأشرح؟» — بل اسألي: «ماذا أريد أن يصبح الطالب قادرًا على فعله؟»</p>
+
+            <div class="grid md:grid-cols-2 gap-4 mb-6 text-xs">
+                <div class="bg-rose-50/60 p-4 rounded-2xl border border-rose-100">
+                    <p class="text-rose-600 font-bold mb-1">❌ الهدف الضعيف</p>
+                    <p class="text-rose-900">أن يتعرف الطالب على أسباب التلوث.</p>
+                </div>
+                <div class="bg-teal-50/60 p-4 rounded-2xl border border-teal-100">
+                    <p class="text-teal-700 font-bold mb-1">✅ الأقوى</p>
+                    <p class="text-teal-900">أن يحلل الطالب أسباب التلوث في بيئته ويقترح حلًا قابلًا للتطبيق.</p>
+                </div>
+            </div>
+
+            <div class="bg-slate-50 p-5 rounded-2xl text-center border border-slate-100">
+                <p class="font-bold text-slate-800 mb-3 text-xs">هنا تغير كل شيء — أصبح متصلًا بناتج واحد:</p>
+                <div class="flex flex-wrap justify-center items-center gap-2 text-xs font-bold text-teal-900">
+                    <span class="bg-white px-3.5 py-1.5 rounded-lg border border-slate-200">الهدف</span>
+                    <span>←</span>
+                    <span class="bg-white px-3.5 py-1.5 rounded-lg border border-slate-200">النشاط</span>
+                    <span>←</span>
+                    <span class="bg-white px-3.5 py-1.5 rounded-lg border border-slate-200">السؤال</span>
+                    <span>←</span>
+                    <span class="bg-white px-3.5 py-1.5 rounded-lg border border-slate-200">التقويم</span>
+                    <span>←</span>
+                    <span class="bg-white px-3.5 py-1.5 rounded-lg border border-slate-200">المنتج النهائي</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- سادسًا: معادلة الحصة الاستثنائية -->
+        <section class="bg-white p-8 rounded-3xl shadow-xs border border-slate-100">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="bg-teal-100 text-teal-800 text-xs font-bold px-2.5 py-1 rounded-md">سادسًا</span>
+            </div>
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-2">معادلة الحصة الاستثنائية</h2>
+            <p class="text-slate-600 mb-6 text-sm">احفظي هذه المعادلة — ويمكن للمعلمة تطبيقها في دقائق.</p>
+
+            <div class="bg-amber-50/60 border border-amber-200 text-amber-900 p-5 rounded-2xl text-center text-sm md:text-base font-bold mb-8">
+                ناتج واضح + سؤال عميق + تجربة تعلم + تغذية راجعة + دليل على التعلم <span class="text-amber-600">= أثر</span>
+            </div>
+
+            <div class="space-y-3 text-xs">
+                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-100 flex gap-3 items-start">
+                    <span class="bg-amber-600 text-white font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0">1</span>
+                    <div>
+                        <span class="text-teal-700 font-bold block mb-0.5">قبل الحصة · ناتج واضح</span>
+                        <h3 class="font-bold text-slate-900 text-sm mb-1">ناتج واضح</h3>
+                        <p class="text-slate-600">حددي ناتجًا واحدًا مهمًا: ماذا أريد أن يصبح الطالب قادرًا على فعله؟</p>
+                    </div>
+                </div>
+                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-100 flex gap-3 items-start">
+                    <span class="bg-amber-600 text-white font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0">2</span>
+                    <div>
+                        <span class="text-teal-700 font-bold block mb-0.5">أثناء الحصة · سؤال عميق</span>
+                        <h3 class="font-bold text-slate-900 text-sm mb-1">سؤال عميق</h3>
+                        <p class="text-slate-600">اطرحي سؤالًا لا يمكن الإجابة عنه بالحفظ فقط.</p>
+                    </div>
+                </div>
+                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-100 flex gap-3 items-start">
+                    <span class="bg-amber-600 text-white font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0">3</span>
+                    <div>
+                        <span class="text-teal-700 font-bold block mb-0.5">منتصف الحصة · تجربة تعلم</span>
+                        <h3 class="font-bold text-slate-900 text-sm mb-1">تجربة تعلم</h3>
+                        <p class="text-slate-600">اجعلي الطالب يفعل شيئًا: يحل، يصمم، يقارن، يناقش، يفسر، يطبق.</p>
+                    </div>
+                </div>
+                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-100 flex gap-3 items-start">
+                    <span class="bg-amber-600 text-white font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0">4</span>
+                    <div>
+                        <span class="text-teal-700 font-bold block mb-0.5">قبل النهاية · دليل على التعلم</span>
+                        <h3 class="font-bold text-slate-900 text-sm mb-1">دليل على التعلم</h3>
+                        <p class="text-slate-600">اجمعي دليلًا سريعًا: «اكتبي في دقيقة: ما الفكرة التي فهمتها؟ وما السؤال الذي ما زال لديك؟»</p>
+                    </div>
+                </div>
+                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-100 flex gap-3 items-start">
+                    <span class="bg-amber-600 text-white font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0">5</span>
+                    <div>
+                        <span class="text-teal-700 font-bold block mb-0.5">بعد الحصة · قرار</span>
+                        <h3 class="font-bold text-slate-900 text-sm mb-1">قرار</h3>
+                        <p class="text-slate-600">من يحتاج دعمًا؟ من أتقن؟ من يحتاج تحديًا أكبر؟ التقويم هنا أداة لتحسين التعلم لا مجرد درجة.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- سابعًا: ما الذي يميز المعلمة الاستثنائية؟ -->
+        <section class="bg-white p-8 rounded-3xl shadow-xs border border-slate-100">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="bg-teal-100 text-teal-800 text-xs font-bold px-2.5 py-1 rounded-md">سابعًا</span>
+            </div>
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-2">ما الذي يميز المعلمة الاستثنائية؟</h2>
+            <p class="text-slate-600 mb-6 text-sm">الفرق ليس في الجهد، بل في الاتجاه.</p>
+
+            <div class="space-y-3 text-xs">
+                <div class="grid md:grid-cols-2 gap-3">
+                    <div class="bg-rose-50/60 p-4 rounded-xl border border-rose-100 text-rose-900">
+                        <span class="font-bold block mb-1 text-rose-600">المعلمة العادية</span>
+                        «هل فهمتم؟»
+                    </div>
+                    <div class="bg-teal-50/60 p-4 rounded-xl border border-teal-100 text-teal-900">
+                        <span class="font-bold block mb-1 text-teal-700">المعلمة الاستثنائية</span>
+                        «أروني كيف عرفتم.»
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-2 gap-3">
+                    <div class="bg-rose-50/60 p-4 rounded-xl border border-rose-100 text-rose-900">
+                        <span class="font-bold block mb-1 text-rose-600">المعلمة العادية</span>
+                        تعطي الإجابة.
+                    </div>
+                    <div class="bg-teal-50/60 p-4 rounded-xl border border-teal-100 text-teal-900">
+                        <span class="font-bold block mb-1 text-teal-700">المعلمة الاستثنائية</span>
+                        تصنع السؤال الذي يقود الطالب إلى اكتشافها.
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-2 gap-3">
+                    <div class="bg-rose-50/60 p-4 rounded-xl border border-rose-100 text-rose-900">
+                        <span class="font-bold block mb-1 text-rose-600">المعلمة العادية</span>
+                        تخشى الخطأ.
+                    </div>
+                    <div class="bg-teal-50/60 p-4 rounded-xl border border-teal-100 text-teal-900">
+                        <span class="font-bold block mb-1 text-teal-700">المعلمة الاستثنائية</span>
+                        تجعل الخطأ مادة للتعلم.
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-2 gap-3">
+                    <div class="bg-rose-50/60 p-4 rounded-xl border border-rose-100 text-rose-900">
+                        <span class="font-bold block mb-1 text-rose-600">المعلمة العادية</span>
+                        تنهي الدرس عندما ينتهي الوقت.
+                    </div>
+                    <div class="bg-teal-50/60 p-4 rounded-xl border border-teal-100 text-teal-900">
+                        <span class="font-bold block mb-1 text-teal-700">المعلمة الاستثنائية</span>
+                        لا تنهيه حتى ترى أثر التعلم.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ثامنًا: بصمة المعلمة الاستثنائية -->
+        <section class="bg-white p-8 rounded-3xl shadow-xs border border-slate-100">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="bg-teal-100 text-teal-800 text-xs font-bold px-2.5 py-1 rounded-md">ثامنًا</span>
+            </div>
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-2">بصمة المعلمة الاستثنائية</h2>
+            <p class="text-slate-600 mb-6 text-sm">اسألي نفسك في نهاية كل أسبوع — هل طلابي:</p>
+
+            <div class="grid md:grid-cols-2 gap-2.5 mb-6 text-xs">
+                <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-100 font-medium text-slate-700">✔️ أصبحوا أكثر قدرة على التفكير؟</div>
+                <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-100 font-medium text-slate-700">✔️ أصبحوا أكثر جرأة في السؤال؟</div>
+                <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-100 font-medium text-slate-700">✔️ أصبحوا قادرين على تفسير إجاباتهم؟</div>
+                <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-100 font-medium text-slate-700">✔️ أصبحوا أكثر استقلالية؟</div>
+                <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-100 font-medium text-slate-700">✔️ أصبحوا يتعاونون بصورة أفضل؟</div>
+                <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-100 font-medium text-slate-700">✔️ أصبحوا يوظفون المعرفة في موقف جديد؟</div>
+                <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-100 font-medium text-slate-700 md:col-span-2">✔️ أصبحوا يرون التعلم مرتبطًا بحياتهم؟</div>
+            </div>
+
+            <p class="text-teal-900 font-bold text-center text-xs">إذا كان الجواب يتكرر «نعم» — فأنتِ لا تدرسين منهجًا فقط، أنتِ تصنعين نواتج تعلم.</p>
+        </section>
+
+         <!-- الختامية والتأمل -->
+        <section class="bg-gradient-to-br from-[#ffe4e6] to-[#68a69d] text-white p-8 rounded-3xl text-center space-y-6 shadow-sm">
+            <p class="text-lg md:text-xl font-bold text-teal-100">
+                المعلمة الاستثنائية ليست التي تجعل الطالب يقول «أحب معلمتي» فحسب —<br>بل التي تجعله يقول: «بسببها… أصبحت أستطيع».
+            </p>
+            <div class="flex flex-wrap justify-center gap-2 text-xs">
+                <span class="bg-teal-900/40 px-3 py-1.5 rounded-lg border border-teal-500/30">أستطيع أن أفكر.</span>
+                <span class="bg-teal-900/40 px-3 py-1.5 rounded-lg border border-teal-500/30">أستطيع أن أبحث.</span>
+                <span class="bg-teal-900/40 px-3 py-1.5 rounded-lg border border-teal-500/30">أستطيع أن أحلل.</span>
+                <span class="bg-teal-900/40 px-3 py-1.5 rounded-lg border border-teal-500/30">أستطيع أن أبدع.</span>
+                <span class="bg-teal-900/40 px-3 py-1.5 rounded-lg border border-teal-500/30">أستطيع أن أحل مشكلة.</span>
+                <span class="bg-teal-900/40 px-3 py-1.5 rounded-lg border border-teal-500/30">أستطيع أن أتعلم دون أن أنتظر من يعلمني.</span>
+            </div>
+            <p class="text-teal-200 text-xs">هنا يتحول التعليم من حصة تُنجز… إلى أثر يبقى.</p>
+        </section>
+
+         <!-- خاتمة مهمة -->
+        <section class="bg-white p-8 rounded-3xl shadow-xs border border-slate-100 text-center space-y-4">
+            <div class="text-amber-500 text-2xl">✨</div>
+            <h2 class="text-xl font-extrabold text-slate-900">رسالتنا للمعلمة </h2>
+            <p class="text-slate-600 text-xs md:text-sm max-w-2xl mx-auto leading-relaxed">
+                لا تجعلي هدفك أن يخرج الطالب من حصتك وهو يعرف أكثر؛ اجعلي هدفك أن يخرج منها وهو يستطيع أكثر.
+            </p>
+            <p class="text-teal-900 font-bold text-xs md:text-sm pt-2">
+فالمعلمة الاستثنائية لا تملأ عقولًا بالمعلومات…
+بل توقظ عقولًا قادرة على صناعة المستقبل.
+            </p>
+        </section>
+
+        <!-- القسم الأول: فكرة قوية لتقديم المادة في لقاء -->
+        <section id="opening" class="bg-white p-8 rounded-3xl shadow-xs border border-slate-100 text-center relative">
+            <div class="inline-block bg-teal-50 text-teal-800 text-xs font-bold px-3 py-1 rounded-md mb-3">
+                💬 خاتمة
+            </div>
+            <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 mb-2">فكرة قوية لتقديم المادة في لقاء</h2>
+            <p class="text-slate-500 text-xs md:text-sm mb-6">ابدئي اللقاء بهذا السؤال – ودعي الحضور يكتشف الإجابة طوال الجلسة.</p>
+            
+            <div class="bg-amber-50/50 border border-amber-200/60 p-8 rounded-3xl max-w-2xl mx-auto relative shadow-2xs">
+                <div class="text-amber-400 text-3xl mb-2 font-serif">“</div>
+                <p class="text-xl md:text-2xl font-extrabold text-slate-800 tracking-wide">
+                    «لو دخلتِ صفكِ اليوم، ما الدليل الذي سيقنعك أن التعلم حدث فعلًا؟»
+                </p>
+            </div>
+        </section>
+
+        <!-- القسم الثاني: أسئلة تصنع الفرق -->
+        <section class="bg-white p-8 rounded-3xl shadow-xs border border-slate-100">
+            <div class="text-center mb-8">
+                <div class="inline-block bg-teal-50 text-teal-800 text-xs font-bold px-3 py-1 rounded-md mb-2">
+                    🔄 تأمل ذاتي
+                </div>
+                <h2 class="text-2xl font-extrabold text-slate-900 mb-1">أسئلة تصنع الفرق</h2>
+                <p class="text-slate-500 text-xs">اسألي نفسك هذه الأسئلة بعد كل حصة.</p>
+            </div>
+
+            <div class="space-y-3 max-w-2xl mx-auto">
+                <details class="group bg-slate-50 border border-slate-200/70 rounded-2xl overflow-hidden transition">
+                    <summary class="flex justify-between items-center p-4 cursor-pointer font-bold text-slate-800 text-xs md:text-sm select-none">
+                        <span>من كان يعمل أكثر اليوم: أنا أم الطالبات؟</span>
+                        <span class="transition transform group-open:rotate-180 text-slate-400">⌄</span>
+                    </summary>
+                    <div class="px-4 pb-4 text-xs text-slate-600 border-t border-slate-200/40 pt-3">
+                        تأملي حجم الوقت الذي تتحدثين فيه مقارنة بالوقت الذي تبدع فيه الطالبات وتعملن بمنتج حقيقي.
+                    </div>
+                </details>
+
+                <details class="group bg-slate-50 border border-slate-200/70 rounded-2xl overflow-hidden transition">
+                    <summary class="flex justify-between items-center p-4 cursor-pointer font-bold text-slate-800 text-xs md:text-sm select-none">
+                        <span>ما الدليل لدي أن التعلم حدث؟</span>
+                        <span class="transition transform group-open:rotate-180 text-slate-400">⌄</span>
+                    </summary>
+                    <div class="px-4 pb-4 text-xs text-slate-600 border-t border-slate-200/40 pt-3">
+                        هل اعتمدتِ على شعورك العام أم على دليل ملموس وواضح أنتجته الطالبة؟
+                    </div>
+                </details>
+
+                <details class="group bg-slate-50 border border-slate-200/70 rounded-2xl overflow-hidden transition">
+                    <summary class="flex justify-between items-center p-4 cursor-pointer font-bold text-slate-800 text-xs md:text-sm select-none">
+                        <span>ماذا سأغير غدًا؟</span>
+                        <span class="transition transform group-open:rotate-180 text-slate-400">⌄</span>
+                    </summary>
+                    <div class="px-4 pb-4 text-xs text-slate-600 border-t border-slate-200/40 pt-3">
+                        اتخاذ قرار تطويري واحد بناءً على الملاحظات والتقويم التكويني للحصة السابقة.
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <!-- قسم: البوصلة المهنية للمعلمة الاستثنائية -->
+        <section class="bg-white p-8 rounded-3xl shadow-xs border border-slate-100">
+            <div class="text-center mb-8">
+                <div class="inline-block bg-teal-50 text-teal-800 text-xs font-bold px-3 py-1 rounded-md mb-2">
+                    🧭 الدليل المرجعي
+                </div>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 mb-2">البوصلة المهنية للمعلمة الاستثنائية</h2>
+                <p class="text-slate-500 text-xs md:text-sm">سبعة أبعاد مهنية، وما يقابلها من سلوك قابل للملاحظة داخل المدرسة.</p>
+            </div>
+
+            <!-- شبكة البطاقات المهنية -->
+            <div class="grid md:grid-cols-3 gap-4 text-xs">
+                
+                <!-- البطاقة الأولى -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-bold text-teal-900 text-sm mb-2 pb-2 border-b border-slate-200/60">القيم والمسؤولية المهنية</h3>
+                        <p class="text-slate-700 mb-3 leading-relaxed">أمانة، عدل، احترام، انضباط، وهوية وطنية راسخة.</p>
+                    </div>
+                    <div class="text-slate-500 text-[11px] pt-2 border-t border-slate-200/40">
+                        تحفظ كرامة كل طالبة، تنصف في فرص المشاركة، وتربط التعلم بقيم العمل والإتقان والمواطنة.
+                    </div>
+                </div>
+
+                <!-- البطاقة الثانية -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-bold text-teal-900 text-sm mb-2 pb-2 border-b border-slate-200/60">المعرفة المهنية</h3>
+                        <p class="text-slate-700 mb-3 leading-relaxed">إتقان التخصص وفهم خصائص النمو والفروق الفردية.</p>
+                    </div>
+                    <div class="text-slate-500 text-[11px] pt-2 border-t border-slate-200/40">
+                        تشرح المفهوم بأكثر من تمثيل، وتتوقع مواطن الصعوبة قبل ظهورها.
+                    </div>
+                </div>
+
+                <!-- البطاقة الثالثة -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-bold text-teal-900 text-sm mb-2 pb-2 border-b border-slate-200/60">التصميم التعليمي</h3>
+                        <p class="text-slate-700 mb-3 leading-relaxed">تخطيط التعلم انطلاقًا من ناتج واضح لا من نشاط عابر.</p>
+                    </div>
+                    <div class="text-slate-500 text-[11px] pt-2 border-t border-slate-200/40">
+                        تكتب ناتجا يمكن رؤيته وقياسته، ثم تختار له نشاطا وتقويما منسقين.
+                    </div>
+                </div>
+
+                <!-- البطاقة الرابعة -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-bold text-teal-900 text-sm mb-2 pb-2 border-b border-slate-200/60">التعلم النشط</h3>
+                        <p class="text-slate-700 mb-3 leading-relaxed">انتقال الطالبة من متلقية إلى باحثة ومناقشة وصانعة معنى.</p>
+                    </div>
+                    <div class="text-slate-500 text-[11px] pt-2 border-t border-slate-200/40">
+                        تمنح وقتا للتفكير والحوار والإنتاج، وتقلل الكلام المنفرد لصالح الأسئلة والمهام.
+                    </div>
+                </div>
+
+                <!-- البطاقة الخامسة -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-bold text-teal-900 text-sm mb-2 pb-2 border-b border-slate-200/60">التقويم من أجل التعلم</h3>
+                        <p class="text-slate-700 mb-3 leading-relaxed">جمع دليل مستمر على الفهم واتخاذ قرار تعليمي سريع.</p>
+                    </div>
+                    <div class="text-slate-500 text-[11px] pt-2 border-t border-slate-200/40">
+                        تستخدم سؤالًا كاشفًا، وبطاقة خروج، وتغذية راجعة تصف الخطوة التالية.
+                    </div>
+                </div>
+
+                <!-- البطاقة السادسة -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-bold text-teal-900 text-sm mb-2 pb-2 border-b border-slate-200/60">التمكين الرقمي</h3>
+                        <p class="text-slate-700 mb-3 leading-relaxed">استخدام التقنية لتحسين الفهم والإنصاف، لا لمجرد العرض.</p>
+                    </div>
+                    <div class="text-slate-500 text-[11px] pt-2 border-t border-slate-200/40">
+                        تختار أداة رقمية آمنة وميسرة، وتعلم الطالبات التحقق من المعلومات وحماية بياناتهن.
+                    </div>
+                </div>
+
+                <!-- البطاقة السابعة (موسعة أو منسقة في المنتصف/النهاية) -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between md:col-span-3 max-w-xl mx-auto w-full">
+                    <div>
+                        <h3 class="font-bold text-teal-900 text-sm mb-2 pb-2 border-b border-slate-200/60 text-center">الشراكة والتطوير</h3>
+                        <p class="text-slate-700 mb-3 leading-relaxed text-center">المعلمة متعلمة وقائدة ومتعاونه.</p>
+                    </div>
+                    <div class="text-slate-500 text-[11px] pt-2 border-t border-slate-200/40 text-center">
+                        تتعلم من زميلاتها، تحلل نتائج طالباتها، وتشارك الأسرة في دعم الهدف التعليمي.
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- قسم: ما الذي تضيفه المعايير العالمية؟ -->
+        <section class="bg-white p-8 rounded-3xl shadow-xs border border-slate-100">
+            <div class="text-center mb-8">
+                <div class="inline-block bg-teal-50 text-teal-800 text-xs font-bold px-3 py-1 rounded-md mb-2">
+                    🌐 عدسات مساندة
+                </div>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 mb-2">ما الذي تضيفه المعايير العالمية؟</h2>
+                <p class="text-slate-500 text-xs md:text-sm">لا يلغي أي إطار عالمي خصوصية السياق الوطني، لكنه يمنح عدسات إضافية لقراءة الممارسة.</p>
+            </div>
+
+            <!-- شبكة البطاقات الثلاث -->
+            <div class="grid md:grid-cols-3 gap-6">
+                
+                <!-- البطاقة الأولى: بوصلة التعلم (OECD 2030) -->
+                <div class="bg-gradient-to-b from-amber-50/40 to-white p-6 rounded-3xl border border-amber-200/50 shadow-xs flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-bold text-slate-900 text-base mb-3 text-center">بوصلة التعلم 2030 (OECD)</h3>
+                        <p class="text-slate-600 text-xs leading-relaxed text-center">
+                            وكالة الطالب، والرفاه، والمعرفة، والمهارات، والاتجاهات، والقيم في قلب التعلم: أن تختار الطالبة وتفسر وتتصرف بمسؤولية في مواقف جديدة.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- البطاقة الثانية: معيار ISTE للمعلمين -->
+                <div class="bg-gradient-to-b from-teal-50/40 to-white p-6 rounded-3xl border border-teal-200/50 shadow-xs flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-bold text-slate-900 text-base mb-3 text-center">معيار ISTE للمعلمين</h3>
+                        <p class="text-slate-600 text-xs leading-relaxed text-center">
+                            سبعة أدوار مترابطة: متعلمة، قائدة، مواطنة رقمية، متعاونة، مصممة، ميسرة، ومحللة.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- البطاقة الثالثة: إطار اليونسكو للكفايات الرقمية -->
+                <div class="bg-gradient-to-b from-slate-50 to-white p-6 rounded-3xl border border-slate-200/70 shadow-xs flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-bold text-slate-900 text-base mb-3 text-center">إطار اليونسكو للكفايات الرقمية</h3>
+                        <p class="text-slate-600 text-xs leading-relaxed text-center">
+                            18 كفاية و64 هدفًا تربط التقنية بالتدريس والتعلم والتقويم والتنظيم المدرسي والتطوير المهني.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- قسم: مهارات القرن 21 داخل المهمة نفسها -->
+        <section class="bg-white p-8 rounded-3xl shadow-xs border border-slate-100">
+            <div class="text-center mb-8">
+                <div class="inline-block bg-teal-50 text-teal-800 text-xs font-bold px-3 py-1 rounded-md mb-2">
+                    🎯 تطبيق عملي
+                </div>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 mb-2">مهارات القرن 21 داخل المهمة نفسها</h2>
+                <p class="text-slate-500 text-xs md:text-sm">لا تُدَرَّس هذه المهارات في هامش الدرس، بل تُبنى داخل المهمة ويُجمع دليلها.</p>
+            </div>
+
+            <!-- شبكة البطاقات المهارية -->
+            <div class="grid md:grid-cols-2 gap-4 text-xs">
+                
+                <!-- البطاقة الأولى: التفكير الناقد -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-2 pb-2 border-b border-slate-200/60">
+                            <h3 class="font-bold text-teal-900 text-sm">التفكير الناقد</h3>
+                        </div>
+                        <p class="text-slate-700 mb-3 leading-relaxed">مقارنة مصدرين أو تفسيرين، ثم تبرير أحدهما بالدليل.</p>
+                    </div>
+                    <div class="text-slate-500 text-[11px] pt-2 border-t border-slate-200/40">
+                        <span class="font-bold text-slate-600">دليل التعلم:</span> حجة مكتوبة أو شفهية تتضمن دليلًا وتفسيرًا.
+                    </div>
+                </div>
+
+                <!-- البطاقة الثانية: الإبداع -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-2 pb-2 border-b border-slate-200/60">
+                            <h3 class="font-bold text-teal-900 text-sm">الإبداع</h3>
+                        </div>
+                        <p class="text-slate-700 mb-3 leading-relaxed">إنتاج حلين مختلفين لمشكلة واقعية، ثم تحسين أحدهما.</p>
+                    </div>
+                    <div class="text-slate-500 text-[11px] pt-2 border-t border-slate-200/40">
+                        <span class="font-bold text-slate-600">دليل التعلم:</span> نموذج أولي، تصميم، قصة، أو طريقة غير نمطية.
+                    </div>
+                </div>
+
+                <!-- البطاقة الثالثة: التواصل -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-2 pb-2 border-b border-slate-200/60">
+                            <h3 class="font-bold text-teal-900 text-sm">التواصل</h3>
+                        </div>
+                        <p class="text-slate-700 mb-3 leading-relaxed">عرض فكرة في دقيقة واحدة مع مراعاة الجمهور.</p>
+                    </div>
+                    <div class="text-slate-500 text-[11px] pt-2 border-t border-slate-200/40">
+                        <span class="font-bold text-slate-600">دليل التعلم:</span> وضوح الفكرة، ترتيبها، والقدرة على الإجابة عن سؤال.
+                    </div>
+                </div>
+
+                <!-- البطاقة الرابعة: التعاون -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-2 pb-2 border-b border-slate-200/60">
+                            <h3 class="font-bold text-teal-900 text-sm">التعاون</h3>
+                        </div>
+                        <p class="text-slate-700 mb-3 leading-relaxed">فريق بأدوار محددة: منسقة، باحثة، موثقة، عارضة.</p>
+                    </div>
+                    <div class="text-slate-500 text-[11px] pt-2 border-t border-slate-200/40">
+                        <span class="font-bold text-slate-600">دليل التعلم:</span> منتج جماعي مع أثر واضح لمساهمة كل طالبة.
+                    </div>
+                </div>
+
+                <!-- البطاقة الخامسة: الثقافة الرقمية -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-2 pb-2 border-b border-slate-200/60">
+                            <h3 class="font-bold text-teal-900 text-sm">الثقافة الرقمية</h3>
+                        </div>
+                        <p class="text-slate-700 mb-3 leading-relaxed">التحقق من مصدر رقمي، واحترام الملكية والخصوصية.</p>
+                    </div>
+                    <div class="text-slate-500 text-[11px] pt-2 border-t border-slate-200/40">
+                        <span class="font-bold text-slate-600">دليل التعلم:</span> بطاقة تحقق تشمل المؤلف، الدليل، التاريخ، والغرض.
+                    </div>
+                </div>
+
+                <!-- البطاقة السادسة: التعلم الذاتي -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-2 pb-2 border-b border-slate-200/60">
+                            <h3 class="font-bold text-teal-900 text-sm">التعلم الذاتي</h3>
+                        </div>
+                        <p class="text-slate-700 mb-3 leading-relaxed">اختيار هدف أسبوعي ومصدر مناسب ومؤشر إنجاز.</p>
+                    </div>
+                    <div class="text-slate-500 text-[11px] pt-2 border-t border-slate-200/40">
+                        <span class="font-bold text-slate-600">دليل التعلم:</span> سجل تعلم قصير وتأمل في التقدم.
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- قسم: معادلة ناتج التعلم -->
+        <section class="bg-white p-8 rounded-3xl shadow-xs border border-slate-100 text-center">
+            <div class="inline-block bg-teal-50 text-teal-800 text-xs font-bold px-3 py-1 rounded-md mb-2">
+                🎯 من الهدف إلى الناتج
+            </div>
+            <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 mb-2">معادلة ناتج التعلم</h2>
+            <p class="text-slate-500 text-xs md:text-sm mb-8 font-medium">ناتج التعلم = فعل قابل للملاحظة + محتوى وسياق + معيار جودة.</p>
+
+            <!-- بطاقات الأمثلة -->
+            <div class="grid md:grid-cols-2 gap-6 max-w-3xl mx-auto mb-8 text-right">
+                
+                <!-- مثال عملي -->
+                <div class="bg-amber-50/40 p-6 rounded-3xl border border-amber-200/60 shadow-xs flex flex-col justify-between">
+                    <div>
+                        <div class="text-amber-800 font-bold text-xs mb-2">مثال عملي</div>
+                        <p class="text-slate-800 text-xs md:text-sm leading-relaxed font-bold">
+                            «أن تحلل الطالبة استهلاك الماء في المنزل، ثم تصمم إجراءين قابلين للتنفيذ، وتبرر اختيارهما ببيانات أو ملاحظات موثقة، بدرجة لا تقل عن 3 من 4 في rubric مختصر».
+                        </p>
+                    </div>
+                </div>
+
+                <!-- مثال غير كافٍ -->
+                <div class="bg-slate-50 p-6 rounded-3xl border border-slate-200/70 shadow-xs flex flex-col justify-between">
+                    <div>
+                        <div class="text-slate-500 font-bold text-xs mb-2">مثال غير كافٍ</div>
+                        <p class="text-slate-600 text-xs md:text-sm leading-relaxed">
+                            «أن تفهم الطالبة أهمية ترشيد الماء».
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- نص ختامي -->
+            <p class="text-slate-500 text-xs md:text-sm max-w-2xl mx-auto leading-relaxed">
+                بهذه الصياغة تنتقل المعلمة من سؤال «ماذا سأشرح؟» إلى أسئلة أكثر أثرًا: ماذا ستفعل الطالبة؟ ما الدليل على تعلمها؟ وما الخطوة التالية إذا لم يتحقق الناتج؟
+            </p>
+        </section>
+
+        <!-- قسم: درس استثنائي في 5 خطوات -->
+        <section class="bg-white p-8 rounded-3xl shadow-xs border border-slate-100">
+            <div class="text-center mb-8">
+                <div class="inline-block bg-teal-50 text-teal-800 text-xs font-bold px-3 py-1 rounded-md mb-2">
+                    ⚡ نموذج جاهز
+                </div>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 mb-2">درس استثنائي في 5 خطوات</h2>
+                <p class="text-slate-500 text-xs md:text-sm">بنية زمنية عملية لحصة مدتها 40 دقيقة.</p>
+            </div>
+
+            <!-- قائمة الخطوات -->
+            <div class="space-y-4 max-w-3xl mx-auto mb-8 text-xs md:text-sm">
+                
+                <!-- الخطوة 1 -->
+                <div class="bg-slate-50/70 p-4 rounded-2xl border border-slate-200/60 flex items-center justify-between gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-8 h-8 rounded-full bg-teal-800 text-white flex items-center justify-center font-bold text-xs shrink-0">1</div>
+                        <div>
+                            <h3 class="font-bold text-slate-900 mb-1">أستثير</h3>
+                            <p class="text-slate-600 text-xs">أبدأ بسؤال أو صورة أو مشكلة حقيقية ترتبط بخبرة الطالبات.</p>
+                        </div>
+                    </div>
+                    <div class="bg-teal-50 text-teal-800 font-bold text-[11px] px-3 py-1.5 rounded-xl shrink-0">
+                        3 دقائق
+                    </div>
+                </div>
+
+                <!-- الخطوة 2 -->
+                <div class="bg-slate-50/70 p-4 rounded-2xl border border-slate-200/60 flex items-center justify-between gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-8 h-8 rounded-full bg-teal-800 text-white flex items-center justify-center font-bold text-xs shrink-0">2</div>
+                        <div>
+                            <h3 class="font-bold text-slate-900 mb-1">أستكشف</h3>
+                            <p class="text-slate-600 text-xs">أتيح محاولة فردية أو ثنائية قبل تقديم الشرح المباشر.</p>
+                        </div>
+                    </div>
+                    <div class="bg-teal-50 text-teal-800 font-bold text-[11px] px-3 py-1.5 rounded-xl shrink-0">
+                        7 دقائق
+                    </div>
+                </div>
+
+                <!-- الخطوة 3 -->
+                <div class="bg-slate-50/70 p-4 rounded-2xl border border-slate-200/60 flex items-center justify-between gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-8 h-8 rounded-full bg-teal-800 text-white flex items-center justify-center font-bold text-xs shrink-0">3</div>
+                        <div>
+                            <h3 class="font-bold text-slate-900 mb-1">أبني المعنى</h3>
+                            <p class="text-slate-600 text-xs">أوظف الحوار والتمثيل والأمثلة، وأربط الجديد بالمعرفة السابقة.</p>
+                        </div>
+                    </div>
+                    <div class="bg-teal-50 text-teal-800 font-bold text-[11px] px-3 py-1.5 rounded-xl shrink-0">
+                        10 دقائق
+                    </div>
+                </div>
+
+                <!-- الخطوة 4 -->
+                <div class="bg-slate-50/70 p-4 rounded-2xl border border-slate-200/60 flex items-center justify-between gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-8 h-8 rounded-full bg-teal-800 text-white flex items-center justify-center font-bold text-xs shrink-0">4</div>
+                        <div>
+                            <h3 class="font-bold text-slate-900 mb-1">أطبق وأنتج</h3>
+                            <p class="text-slate-600 text-xs">تنفذ الطالبات مهمة أصيلة فيها اختيار أو حل أو تصميم.</p>
+                        </div>
+                    </div>
+                    <div class="bg-teal-50 text-teal-800 font-bold text-[11px] px-3 py-1.5 rounded-xl shrink-0">
+                        15 دقيقة
+                    </div>
+                </div>
+
+                <!-- الخطوة 5 -->
+                <div class="bg-slate-50/70 p-4 rounded-2xl border border-slate-200/60 flex items-center justify-between gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-8 h-8 rounded-full bg-teal-800 text-white flex items-center justify-center font-bold text-xs shrink-0">5</div>
+                        <div>
+                            <h3 class="font-bold text-slate-900 mb-1">أتحقق وأتقدم</h3>
+                            <p class="text-slate-600 text-xs">أستخدم تقويمًا تكوينيًا سريعًا، ثم أحدد علاجًا أو إثراءً.</p>
+                        </div>
+                    </div>
+                    <div class="bg-teal-50 text-teal-800 font-bold text-[11px] px-3 py-1.5 rounded-xl shrink-0">
+                        5 دقائق
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- بطاقة المثال السريع -->
+            <div class="bg-amber-50/40 border border-amber-200/60 p-6 rounded-3xl max-w-3xl mx-auto text-right shadow-xs">
+                <div class="text-amber-800 font-bold text-xs mb-2">مثال سريع</div>
+                <p class="text-slate-700 text-xs md:text-sm leading-relaxed">
+                    في درس عن التغير المناخي، لا تكتفي المعلمة بتعريف المفهوم: بل تعرض استهلاكًا افتراضيًا للطاقة وتطلب من الفرق تفسير البيانات واقتراح حل وعرضه. ثم تستخدم بطاقة خروج: «ما الدليل الذي تغير رأيك؟ وما الإجراء الذي ستجربينه؟».
+                </p>
+            </div>
+        </section>
+        <!-- قسم: سبع ركائز تكمل بناء الحصة الاستثنائية -->
+        <section class="bg-white p-8 rounded-3xl shadow-xs border border-slate-100">
+            <div class="text-center mb-8">
+                <div class="inline-block bg-teal-50 text-teal-800 text-xs font-bold px-3 py-1 rounded-md mb-2">
+                    📚 ركائز لا غنى عنها
+                </div>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 mb-2">سبع ركائز تكمل بناء الحصة الاستثنائية</h2>
+                <p class="text-slate-500 text-xs md:text-sm">خمس خطوات تبني الهيكل، وسبع ركائز تملؤه بالروح. تأكدي من حضورها مجتمعةً لا متفرقةً.</p>
+            </div>
+
+            <!-- شبكة البطاقات السبع -->
+            <div class="grid md:grid-cols-3 gap-4 text-xs">
+                
+                <!-- البطاقة الأولى -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-bold text-teal-900 text-sm mb-2 pb-2 border-b border-slate-200/60">التعليم المتمايز</h3>
+                        <p class="text-slate-700 mb-3 leading-relaxed">تنوع المهام والمستويات والدعم بحسب استعداد كل طالبة واحتياجها؛ فالإتقان أن تصل الجميع، لا أن يصل البعض.</p>
+                    </div>
+                </div>
+
+                <!-- البطاقة الثانية -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-bold text-teal-900 text-sm mb-2 pb-2 border-b border-slate-200/60">التعلم بالاستقصاء</h3>
+                        <p class="text-slate-700 mb-3 leading-relaxed">ابدئي بسؤال محرك أو مشكلة، واتركي للطالبات أن يبحثن ويجربن ويكتشفن الإجابة بدل تلقيها جاهزة.</p>
+                    </div>
+                </div>
+
+                <!-- البطاقة الثالثة -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-bold text-teal-900 text-sm mb-2 pb-2 border-b border-slate-200/60">التفكير الناقد والإبداعي</h3>
+                        <p class="text-slate-700 mb-3 leading-relaxed">مهام تتطلب تحليلاً ومقارنة وتفسيرًا، وإنتاج حلول غير نمطية والدفاع عنها بالدليل – لا استرجاعًا.</p>
+                    </div>
+                </div>
+
+                <!-- البطاقة الرابعة -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-bold text-teal-900 text-sm mb-2 pb-2 border-b border-slate-200/60">تعدد أدوات التقويم</h3>
+                        <p class="text-slate-700 mb-3 leading-relaxed">سؤال كاشف، ملاحظة، بطاقة خروج، معيار أداء (rubric)، محفظة – تنوعي الأدوات فلا أداة واحدة تكفي لرسم صورة كاملة.</p>
+                    </div>
+                </div>
+
+                <!-- البطاقة الخامسة -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-bold text-teal-900 text-sm mb-2 pb-2 border-b border-slate-200/60">التعليم الإلكتروني والمنصات والخبرات</h3>
+                        <p class="text-slate-700 mb-3 leading-relaxed">توظيف منصات رقمية آمنة ومثيرات (صورة، فيديو، بيانات) بغاية تربوية تخدم الناتج، لا لمجرد العرض.</p>
+                    </div>
+                </div>
+
+                <!-- البطاقة السادسة -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-bold text-teal-900 text-sm mb-2 pb-2 border-b border-slate-200/60">ربط التعلم بالحياة</h3>
+                        <p class="text-slate-700 mb-3 leading-relaxed">اجعلي المحتوى ينبع من مشكلات وسياقات حقيقية يلمسها الطالب في واقعه، فيرى للمعرفة معنى وقيمة.</p>
+                    </div>
+                </div>
+
+                <!-- البطاقة السابعة (منسقة في المنتصف) -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between md:col-span-3 max-w-xl mx-auto w-full">
+                    <div>
+                        <h3 class="font-bold text-teal-900 text-sm mb-2 pb-2 border-b border-slate-200/60 text-center">توظيف المعلومة للمستقبل</h3>
+                        <p class="text-slate-700 mb-3 leading-relaxed text-center">اطلبي نقل الأثر خارج الحصة: قرار يتخذ، موقف جديد يحل، عادة تتغير – فالتعلم الذي لا يُستخدم يُنسى.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- قسم: الحرص على النمو المهني بجميع أوعيته -->
+        <section class="bg-white p-8 rounded-3xl shadow-xs border border-slate-100">
+            <div class="text-center mb-8">
+                <div class="inline-block bg-teal-50 text-teal-800 text-xs font-bold px-3 py-1 rounded-md mb-2">
+                    🌱 نمو لا يتوقف
+                </div>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 mb-2">الحرص على النمو المهني بجميع أوعيته</h2>
+                <p class="text-slate-500 text-xs md:text-sm">المعلمة الاستثنائية متعلمة مدى الحياة؛ تُنقي نفسها عبر أوعية متعددة تتكامل، لا عبر وعاء واحد. اخلصي النية، واجعلي لكل وعاء وفناً ومؤشراً.</p>
+            </div>
+
+            <!-- شبكة البطاقات المهنية -->
+            <div class="grid md:grid-cols-3 gap-4 text-xs mb-8">
+                
+                <!-- البطاقة الأولى: التأمل المهني -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-bold text-teal-900 text-sm mb-2 pb-2 border-b border-slate-200/60">التأمل المهني</h3>
+                        <p class="text-slate-700 mb-3 leading-relaxed">تأمل كل حصة بعد انتهائها: ما الذي نجح؟ ما الذي لم يصل الطالبات؟ وثقي قرارًا تطويريًا واحدًا بناءً على الدليل.</p>
+                    </div>
+                </div>
+
+                <!-- البطاقة الثانية: التدريب أثناء الخدمة -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-bold text-teal-900 text-sm mb-2 pb-2 border-b border-slate-200/60">التدريب أثناء الخدمة</h3>
+                        <p class="text-slate-700 mb-3 leading-relaxed">الالتحاق بالبرامج والورش التدريبية الرسمية، وتطبيق ما يُكتسب فورًا داخل الفصل لا اكتفاءً بالحضور.</p>
+                    </div>
+                </div>
+
+                <!-- البطاقة الثالثة: المجتمع المهني والشبكات -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-bold text-teal-900 text-sm mb-2 pb-2 border-b border-slate-200/60">المجتمع المهني والشبكات</h3>
+                        <p class="text-slate-700 mb-3 leading-relaxed">تبادل الخبرات مع الزميلات، والمشاركة في الشبكات المهنية ومجتمعات التعلم ومجموعات التخصص.</p>
+                    </div>
+                </div>
+
+                <!-- البطاقة الرابعة: الملاحظة المتبادلة والإرشاد -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-bold text-teal-900 text-sm mb-2 pb-2 border-b border-slate-200/60">الملاحظة المتبادلة والإرشاد</h3>
+                        <p class="text-slate-700 mb-3 leading-relaxed">زيارة حصص زميلات والتأمل فيها، ودعوة من تثقين لملاحظتك: الملاحظة الخارجية مرآة لما لا تراه العين وحدها.</p>
+                    </div>
+                </div>
+
+                <!-- البطاقة الخامسة: البحث الإجرائي -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-bold text-teal-900 text-sm mb-2 pb-2 border-b border-slate-200/60">البحث الإجرائي</h3>
+                        <p class="text-slate-700 mb-3 leading-relaxed">دراسة مشكلة واقعية في الفصل (ضعف مهارة، فروق فردية)، وجمع البيانات واقتراح حل وتجربته وقياس أثره.</p>
+                    </div>
+                </div>
+
+                <!-- البطاقة السادسة: القراءة المهنية والتعلم الرقمي -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-bold text-teal-900 text-sm mb-2 pb-2 border-b border-slate-200/60">القراءة المهنية والتعلم الرقمي</h3>
+                        <p class="text-slate-700 mb-3 leading-relaxed">متابعة مصادر متخصصة وكتب وأبحاث ومحتوى رقمي موثوق يُثري التخصص ويوسع الـ repertoires المهنية.</p>
+                    </div>
+                </div>
+
+                <!-- البطاقة السابعة: الحقيبة المهنية (ملف الإنجاز) -->
+                <div class="bg-slate-50/70 p-5 rounded-2xl border border-slate-200/60 flex flex-col justify-between md:col-span-3 max-w-xl mx-auto w-full">
+                    <div>
+                        <h3 class="font-bold text-teal-900 text-sm mb-2 pb-2 border-b border-slate-200/60 text-center">الحقيبة المهنية (ملف الإنجاز)</h3>
+                        <p class="text-slate-700 mb-3 leading-relaxed text-center">توثيق الأدلة والإنجازات والشهادات والممارسات المتميزة: الحقيبة سيرة مهنية تُروى بالأثر لا بالألقاب.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- بطاقة قاعدة النمو -->
+            <div class="bg-amber-50/40 border border-amber-200/60 p-6 rounded-3xl max-w-3xl mx-auto text-right shadow-xs">
+                <div class="text-amber-800 font-bold text-xs mb-2">قاعدة النمو</div>
+                <p class="text-slate-700 text-xs md:text-sm leading-relaxed">
+                    النمو المهني ليس أنشطة تُجمع، بل أثراً يتراكم. احرصي أن يكون لكل وعاء وفد ومؤشر: ما الذي تغير في ممارستي؟ ما الذي تحسن في تعلم طالباتي؟ فالوعاء الذي لا يثري الممارسة يبقى اسقاً بلا أثر.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- القسم المضاف: عادة يومية (روتين يجعل التميز عادة) -->
+        <section class="bg-white p-8 rounded-3xl shadow-xs border border-slate-100">
+            <div class="flex items-center gap-2 mb-2">
+                <span class="bg-teal-100 text-teal-800 text-xs font-bold px-2.5 py-1 rounded-md">عادة يومية</span>
+            </div>
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-1">روتين يجعل التميز عادة</h2>
+            <p class="text-slate-600 mb-6 text-xs">ثلاث لحظات صغيرة تصنع فرقًا تراكميًا.</p>
+
+            <div class="grid md:grid-cols-3 gap-4 mb-8 text-xs">
+                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-100">
+                    <span class="font-bold text-teal-700 block mb-1">قبل الدرس</span>
+                    <p class="text-slate-600">تكتبين ناتجا واحدا قابلا للقياس، ودليلا سنجمعه، وتخارين لمراعاة الفروق الفردية.</p>
+                </div>
+                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-100">
+                    <span class="font-bold text-teal-700 block mb-1">أثناء الدرس</span>
+                    <p class="text-slate-600">تمنح وقتا للتفكير قبل الإجابة، وتطرح سؤالا يتطلب تفكيرا لا استرجاعا، وتراقب من لم تصلها فرصة المشاركة.</p>
+                </div>
+                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-100">
+                    <span class="font-bold text-teal-700 block mb-1">بعد الدرس</span>
+                    <p class="text-slate-600">تصنف الأدلة إلى: تحقق، يحتاج دعما، يحتاج إثراء، ثم تعدل درسها التالي بناء عليها.</p>
+                </div>
+            </div>
+
+            <!-- جدول التأمل بعد الحصة -->
+            <div class="overflow-x-auto">
+                <table class="w-full text-right border-collapse text-xs">
+                    <thead>
+                        <tr class="bg-teal-50 text-teal-900 border-b border-teal-100">
+                            <th class="p-3 font-bold">سؤال التأمل بعد الحصة</th>
+                            <th class="p-3 font-bold text-center w-36">مؤشر نجاح عملي</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100 text-slate-700">
+                        <tr>
+                            <td class="p-3">هل كان معظم وقت الحصة من نصيب تعلم الطالبات؟</td>
+                            <td class="p-3 text-center text-slate-500 font-medium">ارتفاع وقت الحديث والعمل المنتج للطالبات.</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3">هل فسّرتُ الناتج الذي حددته؟</td>
+                            <td class="p-3 text-center text-slate-500 font-medium">وجود دليل قصير لكل ناتج.</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3">هل استفادت كل طالبة من مسار مناسب؟</td>
+                            <td class="p-3 text-center text-slate-500 font-medium">تعدد التمثيلات أو مستويات الدعم.</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3">هل حصلت الطالبة على تغذية راجعة قابلة للتنفيذ؟</td>
+                            <td class="p-3 text-center text-slate-500 font-medium">معرفة الطالبة بما أتقنته والخطوة التالية.</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3">ماذا سأغير غدًا؟</td>
+                            <td class="p-3 text-center text-slate-500 font-medium">قرار تطويري واحد مبني على دليل.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+
+        <!-- القسم المضاف: بطاقة تحقق (تقدير أسبوعي مختصر) -->
+        <section class="bg-white p-8 rounded-3xl shadow-xs border border-slate-100">
+            <div class="flex items-center gap-2 mb-2">
+                <span class="bg-teal-100 text-teal-800 text-xs font-bold px-2.5 py-1 rounded-md">بطاقة تحقق</span>
+            </div>
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-1">تقدير أسبوعي مختصر</h2>
+            <p class="text-slate-600 mb-6 text-xs">0 - لم يظهر 1 - ظهر جزئيًا 2 - ظهر بوضوح.</p>
+
+            <div class="space-y-3 mb-6 text-xs">
+                <div class="flex items-center justify-between bg-slate-50 p-3 rounded-xl border border-slate-100">
+                    <span class="text-slate-700 font-medium">ناتج التعلم واضح ومعلن بلغة مفهومة للطالبات.</span>
+                    <div class="flex gap-2">
+                        <span class="w-7 h-7 rounded-full border border-slate-300 flex items-center justify-center text-slate-600 font-bold">0</span>
+                        <span class="w-7 h-7 rounded-full border border-slate-300 flex items-center justify-center text-slate-600 font-bold">1</span>
+                        <span class="w-7 h-7 rounded-full border border-slate-300 flex items-center justify-center text-slate-600 font-bold">2</span>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between bg-slate-50 p-3 rounded-xl border border-slate-100">
+                    <span class="text-slate-700 font-medium">المهمه تتطلب تفكيرًا أو إنتاجًا يتجاوز التذكر.</span>
+                    <div class="flex gap-2">
+                        <span class="w-7 h-7 rounded-full border border-slate-300 flex items-center justify-center text-slate-600 font-bold">0</span>
+                        <span class="w-7 h-7 rounded-full border border-slate-300 flex items-center justify-center text-slate-600 font-bold">1</span>
+                        <span class="w-7 h-7 rounded-full border border-slate-300 flex items-center justify-center text-slate-600 font-bold">2</span>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between bg-slate-50 p-3 rounded-xl border border-slate-100">
+                    <span class="text-slate-700 font-medium">شاركت الطالبات بفاعلية وتنوعت أدوار هن.</span>
+                    <div class="flex gap-2">
+                        <span class="w-7 h-7 rounded-full border border-slate-300 flex items-center justify-center text-slate-600 font-bold">0</span>
+                        <span class="w-7 h-7 rounded-full border border-slate-300 flex items-center justify-center text-slate-600 font-bold">1</span>
+                        <span class="w-7 h-7 rounded-full border border-slate-300 flex items-center justify-center text-slate-600 font-bold">2</span>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between bg-slate-50 p-3 rounded-xl border border-slate-100">
+                    <span class="text-slate-700 font-medium">استخدم تقويم تكويني أثناء التعلم.</span>
+                    <div class="flex gap-2">
+                        <span class="w-7 h-7 rounded-full border border-slate-300 flex items-center justify-center text-slate-600 font-bold">0</span>
+                        <span class="w-7 h-7 rounded-full border border-slate-300 flex items-center justify-center text-slate-600 font-bold">1</span>
+                        <span class="w-7 h-7 rounded-full border border-slate-300 flex items-center justify-center text-slate-600 font-bold">2</span>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between bg-slate-50 p-3 rounded-xl border border-slate-100">
+                    <span class="text-slate-700 font-medium">قدمت تغذية راجعة تصف كيف تحسن الطالبة.</span>
+                    <div class="flex gap-2">
+                        <span class="w-7 h-7 rounded-full border border-slate-300 flex items-center justify-center text-slate-600 font-bold">0</span>
+                        <span class="w-7 h-7 rounded-full border border-slate-300 flex items-center justify-center text-slate-600 font-bold">1</span>
+                        <span class="w-7 h-7 rounded-full border border-slate-300 flex items-center justify-center text-slate-600 font-bold">2</span>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between bg-slate-50 p-3 rounded-xl border border-slate-100">
+                    <span class="text-slate-700 font-medium">روعي اختلاف الاستعداد والاحتياج والقدرة.</span>
+                    <div class="flex gap-2">
+                        <span class="w-7 h-7 rounded-full border border-slate-300 flex items-center justify-center text-slate-600 font-bold">0</span>
+                        <span class="w-7 h-7 rounded-full border border-slate-300 flex items-center justify-center text-slate-600 font-bold">1</span>
+                        <span class="w-7 h-7 rounded-full border border-slate-300 flex items-center justify-center text-slate-600 font-bold">2</span>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between bg-slate-50 p-3 rounded-xl border border-slate-100">
+                    <span class="text-slate-700 font-medium">استخدمت التقنية أو المصادر بغاية تربوية وأمان رقمي.</span>
+                    <div class="flex gap-2">
+                        <span class="w-7 h-7 rounded-full border border-slate-300 flex items-center justify-center text-slate-600 font-bold">0</span>
+                        <span class="w-7 h-7 rounded-full border border-slate-300 flex items-center justify-center text-slate-600 font-bold">1</span>
+                        <span class="w-7 h-7 rounded-full border border-slate-300 flex items-center justify-center text-slate-600 font-bold">2</span>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between bg-slate-50 p-3 rounded-xl border border-slate-100">
+                    <span class="text-slate-700 font-medium">اتخذت المعلمة قرارًا تطويريًا بناء على دليل.</span>
+                    <div class="flex gap-2">
+                        <span class="w-7 h-7 rounded-full border border-slate-300 flex items-center justify-center text-slate-600 font-bold">0</span>
+                        <span class="w-7 h-7 rounded-full border border-slate-300 flex items-center justify-center text-slate-600 font-bold">1</span>
+                        <span class="w-7 h-7 rounded-full border border-slate-300 flex items-center justify-center text-slate-600 font-bold">2</span>
+                    </div>
+                </div>
+            </div>
+
+            <p class="text-slate-500 text-xs text-center">
+                قراءة النتيجة: لا تبحثي عن الكمال؛ اختاري مؤشرًا واحدًا منخفضًا وحوليه إلى تجربة تطويرية في الأسبوع القادم. فالاستثنائية ليست عرضًا مثاليًا في كل حصة، بل تحسين مهني مستمر وأثر إنساني متراكم.
+            </p>
+        </section>
+
+        <!-- خاتمة مهمة -->
+        <section class="bg-white p-8 rounded-3xl shadow-xs border border-slate-100 text-center space-y-4">
+            <div class="text-amber-500 text-2xl">✨</div>
+            <h2 class="text-xl font-extrabold text-slate-900">خاتمة مهمة</h2>
+            <p class="text-slate-600 text-xs md:text-sm max-w-2xl mx-auto leading-relaxed">
+                المعلمة الاستثنائية لا تقول للطالبة: «افهمي، جربي، اسألي، أخطئي بأمان، ثم عودي أقوى». وهي لا تقيس نجاحها بهدوء الصف أو اكتمال الشرائح، وإنما بقدرة طالباتها على التفكير والتعبير والتعاون والاختيار المسؤول ونقل ما تعلمنه إلى الحياة.
+            </p>
+            <p class="text-teal-900 font-bold text-xs md:text-sm pt-2">
+                كل حصة فرصة صغيرة لصناعة أثر أكبر: أكثر معرفة، وأعمق وعيا، وأشد ثقة، وأقدر على خدمة دينها وعالمها.
+            </p>
+        </section>
+
+        <!-- ذيل الصفحة (Footer) -->
+        <footer class="text-center text-xs text-slate-500 space-y-2 pt-6 border-t border-slate-200">
+            <p class="font-bold text-teal-900 text-sm">أنتِ الفرق الذي تنتظره الطالبة</p>
+            <p>المعايير تترجم العمل، والشغف يكتشف بخصوصه وحبة الهوى، واستهلالي.</p>
+            <div class="pt-2 space-y-1 text-slate-600">
+                <p>إعداد مديرة المدرسة: نوره بنت سعيد القحطاني</p>
+                <p>الابتدائية الثانية بالثقبة</p>
+                <p class="font-semibold text-teal-900">العام الدراسي: ١٤٤٨هـ</p>
+            </div>
+        </footer>
+
+    </main>
+
+</body>
+</html>

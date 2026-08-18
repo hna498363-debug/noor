@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسع أسئلة تكشف: أين أنا الآن؟</title>
+    <style>
+        :root {
+            --primary-color: #3b7a67;
+            --primary-dark: #2c5e50;
+            --bg-color: #fcf9ec;
+            --text-color: #333;
+            --card-bg: #ffffff;
+            --accent-color: #d4a373;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        .card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border: 1px solid #eee;
+        }
+        h1, h2, h3 {
+            margin-top: 0;
+        }
+        .btn {
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background-color: var(--primary-dark);
+        }
+        input[type="text"] {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 16px;
+            box-sizing: border-box;
+            margin-top: 10px;
+            text-align: center;
+        }
+        .option-label {
+            display: block;
+            background: #fdfdfd;
+            border: 1px solid #e0e0e0;
+            padding: 12px 15px;
+            border-radius: 8px;
+            margin: 10px 0;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .option-label:hover {
+            background: #f4f4f4;
+        }
+        .hidden {
+            display: none !important;
+        }
+        .badge {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .badge-maerifa { background-color: #e3f2fd; color: #0d47a1; }
+        .badge-mahara { background-color: #fff8e1; color: #ff8f00; }
+        .badge-itqan { background-color: #efebe9; color: #4e342e; }
+        .feedback {
+            margin-top: 12px;
+            padding: 12px;
+            background-color: #f0f7f4;
+            border-right: 4px solid var(--primary-color);
+            border-radius: 4px;
+            font-size: 14px;
+            color: #2c5e50;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: var(--primary-dark);
+            color: white;
+            margin-top: 40px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h2>سؤال استنتاجي · إجابات فورية</h2>
+        <h1>قبل أن نبدأ ... سؤال واحد</h1>
+        <p>اختاري إجابتك بصدق، وستظهر لكِ الإجابة والتعليل مباشرة. لا توجد درجات تُرصد — فقط مرآة صادقة لمستوى المعرفة والمهارة والإتقان.</p>
+    </header>
+
+    <div class="container">
+
+        <!-- 1. صفحة إدخال الاسم -->
+        <div id="name-screen" class="card" style="text-align: center;">
+            <h3>سجلي اسمك أولاً</h3>
+            <p style="font-size: 14px; color: #666;">الاسم الإلزامي لبدء الأسئلة - يظهر في نتيجتك في النهاية</p>
+            <input type="text" id="username" placeholder="أكتبي اسمك هنا..." oninput="checkName()">
+            <br><br>
+            <button id="start-btn" class="btn hidden" onclick="startQuiz()">ابدي الأسئلة</button>
+        </div>
+
+        <!-- 2. شاشة الأسئلة (9 أسئلة) -->
+        <div id="quiz-screen" class="hidden">
+            <div id="questions-container"></div>
+            <div style="text-align: center; margin-top: 30px;">
+                <button class="btn" onclick="showResults()">عرض النتيجة ومؤشر الأثر</button>
+            </div>
+        </div>
+
+        <!-- 3. شاشة النتيجة -->
+        <div id="result-screen" class="card hidden" style="text-align: center;">
+            <h2>مؤشر الأثر - نتيجتك</h2>
+            <h3 id="welcome-user-result"></h3>
+            <h1 id="score-display" style="font-size: 48px; color: var(--primary-color);">0 / 9</h1>
+            <p>أجيبت <span id="answered-count">0</span> من 9</p>
+            <div style="display: flex; justify-content: space-around; margin: 20px 0;">
+                <div><strong>معرفة:</strong> <span id="res-maerifa">2 / 0</span></div>
+                <div><strong>مهارة:</strong> <span id="res-mahara">3 / 0</span></div>
+                <div><strong>إتقان:</strong> <span id="res-itqan">4 / 0</span></div>
+            </div>
+            <br>
+<a href=" index.html" class="...">
+    إعادة المادة التدريبية (الصفحة الرئيسية)
+</a>        </div>
+
+    </div>
+
+    <footer>
+        إعداد مديرة المدرسة: نوره بنت سعيد القحطاني<br>
+        الابتدائية الثانية بالثقبة ١٤٤٨هـ
+    </footer>
+
+    <script>
+        const questionsData = [
+            {
+                id: 1,
+                category: "المحوري",
+                type: "badge-itqan",
+                title: "ما الدليل الحقيقي على أن حصتك اليوم كانت ناجحة؟",
+                options: [
+                    "أن أشرح الدرس كاملًا في الوقت المحدد",
+                    "أن يهدأ الصف وينضبط الجميع",
+                    "أن يصبح الطالب قادرًا على فعل لم يكن يقدر عليه قبل الحصة",
+                    "أن ينال الطلاب درجات مرتفعة في الاختبار"
+                ],
+                correct: 2,
+                reason: "التوجيه التربوي: نجاح الحصة يُقاس بأثر التعلم الحقيقي وتغيير مهارات الطالب وقدراته، وليس مجرد الانتهاء من الشرح أو الانضباط الشكلي."
+            },
+            {
+                id: 2,
+                category: "معرفة",
+                type: "badge-maerifa",
+                title: "صغت ناتح التعلم: «أن يحُليل الطالبة عوامل التعرّض في نص». ما الذي يجعله قابلًا للقياس الدقيق؟",
+                options: [
+                    "أن تختلف النصوص بين الطالبات",
+                    "تحديد مفهوم «عامل التعرض» + عدده المطلوب + معيار الدقة (مثل: تصنّف ثلاثة وتُميِّز)",
+                    "منح درجة على المحاولة مهما كانت الإجابة"
+                ],
+                correct: 1,
+                reason: "التوجيه التربوي: صياغة نواتج التعلم القابلة للقياس تتطلب تحديد المفهوم بدقة والكمية المستهدفة مع معيار واضح للتقويم."
+            },
+            {
+                id: 3,
+                category: "معرفة",
+                type: "badge-maerifa",
+                title: "حين يقول دليل التقويم «التعليم المتمايز»، ما الذي يبقى ثابتًا وما الذي يتغير؟",
+                options: [
+                    "يتغير المحتوى والناتج - كل مجموعة تتعلم شيئًا مختلفًا",
+                    "يتباين الأسلوب والعملية والمنتج. ويبقى ناتج التعلم واحدًا للجميع",
+                    "يتباين الناتج فقط بحسب قدرات الطالبات"
+                ],
+                correct: 1,
+                reason: "التوجيه التربوي: في التمايز، الأهداف ونواتج التعلم تبقى موحدة وثابتة للجميع، بينما تتنوع وتتغير الطرق والوسائل (الأسلوب والعملية والمنتج) لتناسب احتياجات الطالبات."
+            },
+            {
+                id: 4,
+                category: "مهارة",
+                type: "badge-mahara",
+                title: "في بداية درس الاستقصاء، أفضل بداية هي...",
+                options: [
+                    "عرض تعريف المفهوم ثم أمثلة عليه",
+                    "طرح سؤال محزك أو موقف محيّر يدفع الطالبات للتنبؤ والبحث",
+                    "توزيع ورقة العمل مباشرة لتوفير الوقت"
+                ],
+                correct: 1,
+                reason: "التوجيه التربوي: التعلم الاستقصائي يبدأ بإثارة الفضول الذهني وطرح الأسئلة المحيرة لتحفيز التفكير والتنبؤ بدلاً من التلقين المباشر."
+            },
+            {
+                id: 5,
+                category: "مهارة",
+                type: "badge-mahara",
+                title: "أبعد قرار عن البيئة الصفية يخلق الأمان النفسي للتعلم...",
+                options: [
+                    "تكريم المتفوقات أمام الجميع في كل حصة",
+                    "التصحيح الفوري والصريح لكل إجابة خاطئة أمام الصف",
+                    "أن يخطئ الطالب أمام رفاقه دون أن يفقد مكانه، فتتحول الأخطاء إلى فرص للفهم"
+                ],
+                correct: 2,
+                reason: "التوجيه التربوي: الأمان النفسي يتحقق عندما يُنظر للخطأ بوصفه خطوة طبيعية في طريق التعلم وليس مدعاة للخوف أو الإحراج."
+            },
+            {
+                id: 6,
+                category: "مهارة",
+                type: "badge-mahara",
+                title: "أدق أداة للتحقق من التعلم في آخره دقائق...",
+                options: [
+                    "سؤال «هل فهمتم؟» ورفع الأيدي",
+                    "بطاقة خروج فيها مهمة قصيرة يؤديها كل طالب فرديًا",
+                    "إعادة تلخيص المعلمة لأهم النقاط"
+                ],
+                correct: 1,
+                reason: "التوجيه التربوي: بطاقات الخروج تقدم أدلة فردية واقعية عن مدى فهم كل طالب على حدة، على عكس الأسئلة الجماعية العابرة."
+            },
+            {
+                id: 7,
+                category: "إتقان",
+                type: "badge-itqan",
+                title: "في حصة واحدة وجدت ثلاثة مستويات: متقنة، تكاد، متعثرة. التصرف الذي يحقق التمايز الحقيقي...",
+                options: [
+                    "تكليف المتعثرة بأسئلة أسهل ونواتج تعلم أقل",
+                    "شرح المفهوم مرة واحدة ثم ترك الجميع يحل ما يستطيع",
+                    "ناتج تعلم واحد للجميع: المتقنة تكلف بمهمة إثرائية، والكادة تعمل بنموذج موجه، والمتعثرة تتلقى تدريسًا بمدخل بصري، ثم تُعاد القياس للجميع"
+                ],
+                correct: 2,
+                reason: "التوجيه التربوي: التمايز الحقيقي يحافظ على نفس ناتج التعلم للجميع مع تنوع الدعم والاستراتيجيات المقدمة بحسب حاجة كل فئة."
+            },
+            {
+                id: 8,
+                category: "إتقان",
+                type: "badge-itqan",
+                title: "بعد التحقق وجدت 60% لم يُتقن الناتج. التصرف الاحترافي...",
+                options: [
+                    "أكمل الدرس التالي وفق الخطة وأعالج لاحقًا",
+                    "أعيد الشرح نفسه بصوت أعلى وسرعة أبطأ",
+                    "أعيد التدريس بمدخل مختلف لمجموعة، وأكلف المتقنات بمهمة إثرائية، ثم أعيد القياس"
+                ],
+                correct: 2,
+                reason: "التوجيه التربوي: عدم إتقان النسبة الأكبر يتطلب استراتيجية علاجية بمدخل مختلف كلياً وإعادة للقياس، بدلاً من الاستمرار بنفس النهج السابق."
+            },
+            {
+                id: 9,
+                category: "إتقان",
+                type: "badge-itqan",
+                title: "الدليل الأقوى على أثر المعلمة في نموها المهني...",
+                options: [
+                    "عدد الدورات التي حضرتها هذا العام",
+                    "تغير ممارسة صفية محددة وارتفاع مؤشر تعلم لدى الطالبات نتيجة لها",
+                    "عدد شهادات الحضور في الحقيبة المهنية"
+                ],
+                correct: 1,
+                reason: "التوجيه التربوي: الأثر الحقيقي والنمو المهني الحقيقي يُقاس بانعكاس التدريب على تطوير الممارسات الصفية وتحسين تعلم الطلاب عملياً."
+            }
+        ];
+
+        let userName = "";
+        let userAnswers = {};
+
+        function checkName() {
+            const val = document.getElementById("username").value.trim();
+            const btn = document.getElementById("start-btn");
+            if (val.length >= 2) {
+                userName = val;
+                btn.classList.remove("hidden");
+            } else {
+                btn.classList.add("hidden");
+            }
+        }
+
+        function startQuiz() {
+            document.getElementById("name-screen").classList.add("hidden");
+            document.getElementById("quiz-screen").classList.remove("hidden");
+            renderQuestions();
+        }
+
+        function renderQuestions() {
+            const container = document.getElementById("questions-container");
+            container.innerHTML = "";
+            questionsData.forEach((q, index) => {
+                let optionsHtml = "";
+                q.options.forEach((opt, optIndex) => {
+                    optionsHtml += `
+                        <label class="option-label">
+                            <input type="radio" name="q_${q.id}" value="${optIndex}" onclick="selectOption(${q.id}, ${optIndex})">
+                            ${opt}
+                        </label>
+                    `;
+                });
+
+                container.innerHTML += `
+                    <div class="card">
+                        <span class="badge ${q.type}">${q.category}</span>
+                        <h3>السؤال ${index + 1}: ${q.title}</h3>
+                        ${optionsHtml}
+                        <div id="feedback_${q.id}" class="feedback hidden"></div>
+                    </div>
+                `;
+            });
+        }
+
+        function selectOption(qId, optIndex) {
+            userAnswers[qId] = optIndex;
+            const q = questionsData.find(item => item.id === qId);
+            const feedbackEl = document.getElementById(`feedback_${qId}`);
+            
+            // عرض المعلومة والتوجيه التربوي بغض النظر عن الاختيار
+            feedbackEl.innerHTML = `<strong>إضاءة وترشيد تربوي:</strong> ${q.reason}`;
+            feedbackEl.classList.remove("hidden");
+        }
+
+        function showResults() {
+            const answeredCount = Object.keys(userAnswers).length;
+            let score = 0;
+            questionsData.forEach(q => {
+                if (userAnswers[q.id] === q.correct) score++;
+            });
+
+            document.getElementById("welcome-user-result").innerText = `مرحبًا، ${userName}`;
+            document.getElementById("score-display").innerText = `${score} / 9`;
+            document.getElementById("answered-count").innerText = answeredCount;
+
+            document.getElementById("quiz-screen").classList.add("hidden");
+            document.getElementById("result-screen").classList.remove("hidden");
+        }
+
+        function resetToHome() {
+            userAnswers = {};
+            document.getElementById("username").value = "";
+            document.getElementById("start-btn").classList.add("hidden");
+            document.getElementById("result-screen").classList.add("hidden");
+            document.getElementById("name-screen").classList.remove("hidden");
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
